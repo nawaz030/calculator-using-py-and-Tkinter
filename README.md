@@ -8,18 +8,18 @@ Clear (C) button to reset input
 Equals (=) button to evaluate the expression
 Basic error handling for invalid inputs
 
-Tech Stack
+Tech Stack : 
 Python 3
 Tkinter (standard GUI library in Python)
 
-🚀 How to Run
+How to Run : 
 Make sure you have Python installed.
 Copy or download the script.
 Run the script using:
 
 python calculator.py
 
-Learning Outcomes
+Learning Outcomes : 
 Basics of GUI development using Tkinter
 Handling button events and user input
 Building functional layouts with the grid system
